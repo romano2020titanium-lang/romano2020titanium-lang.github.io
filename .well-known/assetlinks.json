@@ -1,15 +1,50 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
   "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.romano2020titaniumlang.smartpriest",
-    "sha256_cert_fingerprints": ["76:B8:9A:20:2E:EA:6C:D3:6B:69:C8:23:96:19:C8:77:4B:3A:74:D3:B5:D8:3B:62:05:E0:A7:EC:A0:9F:28:82"]
+   "namespace": "android_app",
+   "package_name": "io.github.romano2020titaniumlang.smartpriest",
+   "sha256_cert_fingerprints": [
+    "76:B8:9A:20:2E:EA:6C:D3:6B:69:C8:23:96:19:C8:77:4B:3A:74:D3:B5:D8:3B:62:05:E0:A7:EC:A0:9F:28:82"
+   ]
   }
-}, {
-  "relation": ["delegate_permission/common.handle_all_urls"],
+ },
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
   "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.romano2020titaniumlang.mindcatalog",
-    "sha256_cert_fingerprints": ["76:B8:9A:20:2E:EA:6C:D3:6B:69:C8:23:96:19:C8:77:4B:3A:74:D3:B5:D8:3B:62:05:E0:A7:EC:A0:9F:28:82"]
+   "namespace": "android_app",
+   "package_name": "io.github.romano2020titaniumlang.mindcatalog",
+   "sha256_cert_fingerprints": [
+    "76:B8:9A:20:2E:EA:6C:D3:6B:69:C8:23:96:19:C8:77:4B:3A:74:D3:B5:D8:3B:62:05:E0:A7:EC:A0:9F:28:82"
+   ]
   }
-}]
+ },
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "io.github.romano2020titaniumlang.churchaccountant",
+   "sha256_cert_fingerprints": [
+    "76:B8:9A:20:2E:EA:6C:D3:6B:69:C8:23:96:19:C8:77:4B:3A:74:D3:B5:D8:3B:62:05:E0:A7:EC:A0:9F:28:82"
+   ]
+  }
+ },
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "io.github.romano2020titaniumlang.activation3",
+   "sha256_cert_fingerprints": [
+    "76:B8:9A:20:2E:EA:6C:D3:6B:69:C8:23:96:19:C8:77:4B:3A:74:D3:B5:D8:3B:62:05:E0:A7:EC:A0:9F:28:82"
+   ]
+  }
+ }
+]
